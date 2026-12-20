@@ -1,2 +1,17 @@
-# romario-ai-bot
-Free AI Telegram bot: answers questions, generates images (text.pollinations.ai + image.pollinations.ai), describes photos, speaks answers as voice. Deployed via Render.
+# RomarioBiznes AI Bot
+
+Бесплатный Telegram-бот на бесплатных нейросетях (pollinations.ai).
+
+## Что умеет
+- Отвечает на вопросы (с памятью диалога)
+- `картинка: <описание>` — генерирует картинку
+- Присылаешь фото — описывает его
+- `🔊` в начале сообщения — ответ голосом
+
+## Деплой (Render)
+1. New -> Blueprint -> укажи этот репозиторий
+2. В Environment Variables задай `BOT_TOKEN` (токен от @BotFather)
+3. Apply. Готово.
+
+## Переменные окружения
+- `BOT_TOKEN` — обязательно, токен Telegram-бота
